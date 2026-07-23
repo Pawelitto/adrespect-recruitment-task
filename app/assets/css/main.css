@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    /* --- Colors --- */
+    --color-primary: #1B5B31;
+    --color-accent: #DCC1AB;
+
+    --color-surface: #F5F0EC;
+    --color-dark: #111111;
+
+    --color-icon-black: #000000;
+    --color-footer-blue: #003EDC;
+
+    /* --- FONTS --- */
+    --font-sans: 'Inter', sans-serif;
+    --font-heading: 'Montserrat', sans-serif;
+}
