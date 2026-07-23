@@ -11,6 +11,20 @@ export default defineNuxtConfig({
   ],
   devtools: { enabled: true },
 
+  app: {
+    head: {
+      htmlAttrs: {
+        lang: 'pl',
+      },
+      title: 'GiardDesign - Nowoczesne aranżacje ogrodów',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: 'Projektowanie i aranżacja nowoczesnych ogrodów. Sprawdź nasze realizacje i stwórz z nami swój wymarzony ogród.' },
+      ],
+    },
+  },
+
   css: ['~/assets/css/main.css'],
   compatibilityDate: '2025-07-15',
 
