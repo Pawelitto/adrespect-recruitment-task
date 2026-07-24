@@ -1,5 +1,3 @@
 <template>
-  <div>
-    Index
-  </div>
+  <HeroSection />
 </template>

@@ -46,7 +46,7 @@ onClickOutside(containerRef, close)
     >
       <div
         v-if="isOpen"
-        class="absolute top-full left-1/2 -translate-x-1/2 mt-3 w-64 rounded-xl bg-white shadow-lg ring-1 ring-black/5 p-2 origin-top"
+        class="absolute top-full left-1/2 -translate-x-1/2 mt-3 w-64 rounded-xl bg-white shadow-lg ring-1 ring-black/5 p-2 origin-top z-10"
       >
         <NuxtLink
           v-for="item in items"
