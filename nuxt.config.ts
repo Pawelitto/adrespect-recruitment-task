@@ -2,13 +2,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
-
-  modules: [
-    '@nuxt/eslint',
-    '@nuxt/fonts',
-    '@nuxt/icon',
-    '@nuxt/image',
-  ],
+  modules: ['@nuxt/eslint', '@nuxt/fonts', '@nuxt/icon', '@nuxt/image', '@vueuse/nuxt'],
   devtools: { enabled: true },
 
   app: {
@@ -48,5 +42,9 @@ export default defineNuxtConfig({
     defaults: {
       weights: ['100 900'],
     },
+  },
+
+  icon: {
+    size: '24px',
   },
 })

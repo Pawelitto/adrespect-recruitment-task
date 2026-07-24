@@ -17,11 +17,15 @@
     "@nuxt/icon": "2.3.1",
     "@nuxt/image": "2.0.0",
     "@tailwindcss/vite": "^4.3.3",
+    "@vueuse/nuxt": "14.3.0",
     "eslint": "^9.0.0 || ^10.0.0",
     "nuxt": "^4.5.0",
     "tailwindcss": "^4.3.3",
     "vue": "^3.5.40",
     "vue-router": "^5.2.0"
   },
-  "packageManager": "pnpm@9.13.0+sha512.beb9e2a803db336c10c9af682b58ad7181ca0fbd0d4119f2b33d5f2582e96d6c0d93c85b23869295b765170fbdaa92890c0da6ada457415039769edf3c959efe"
+  "packageManager": "pnpm@9.13.0+sha512.beb9e2a803db336c10c9af682b58ad7181ca0fbd0d4119f2b33d5f2582e96d6c0d93c85b23869295b765170fbdaa92890c0da6ada457415039769edf3c959efe",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
 }
