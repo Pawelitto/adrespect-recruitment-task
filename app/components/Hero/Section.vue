@@ -1,6 +1,19 @@
 <script setup lang="ts">
 const { slides } = useHeroSlides()
 const { currentItem, next, prev } = useSlider(slides)
+
+// Preload pierwszego slajdu TYLKO na desktopie (na mobile obrazek jest ukryty i nie powinien być pobierany)
+useHead({
+  link: [
+    {
+      rel: 'preload',
+      as: 'image',
+      href: slides[0]!.image,
+      media: '(min-width: 1024px)',
+      fetchpriority: 'high',
+    },
+  ],
+})
 </script>
 
 <template>

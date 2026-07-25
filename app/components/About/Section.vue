@@ -72,11 +72,11 @@ const { target, isVisible } = useScrollReveal(0.5)
           </div>
 
           <NuxtImg
-            src="images/about/about.webp"
+            src="/images/about/about.webp"
             alt="O firmie giard design"
-            width="100%"
-            height="320px"
-            format="webp"
+            :width="688"
+            :height="720"
+            loading="lazy"
             class="block lg:hidden w-full h-[320px] object-cover rounded-2xl"
           />
         </div>

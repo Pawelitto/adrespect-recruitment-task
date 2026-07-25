@@ -8,7 +8,6 @@ defineProps<{
   <div class="flex flex-col gap-[72px] max-w-[599px] py-12 lg:py-36">
     <div class="flex flex-col gap-11">
       <Transition
-        appear
         mode="out-in"
         enter-active-class="transition duration-300 ease-out delay-0"
         enter-from-class="opacity-0 translate-y-2"
@@ -31,7 +30,6 @@ defineProps<{
       </Transition>
 
       <Transition
-        appear
         mode="out-in"
         enter-active-class="transition duration-300 ease-out delay-200"
         enter-from-class="opacity-0 translate-y-2"
@@ -50,7 +48,6 @@ defineProps<{
     </div>
 
     <Transition
-      appear
       mode="out-in"
       enter-active-class="transition duration-300 ease-out delay-300"
       enter-from-class="opacity-0 translate-y-2"

@@ -58,14 +58,15 @@ watch(
       class="group block w-full overflow-hidden rounded-2xl cursor-pointer"
       @click="emit('select', index)"
     >
-      <NuxtImg
+      <img
         :src="image.src"
         :alt="image.alt"
+        :width="image.width"
+        :height="image.height"
         loading="lazy"
-        format="webp"
         class="w-full h-auto object-cover transition-transform duration-500 ease-out group-hover:scale-105"
         @load="debouncedRecalculate"
-      />
+      >
     </button>
   </div>
 </template>

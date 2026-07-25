@@ -41,7 +41,13 @@ export default defineNuxtConfig({
   fonts: {
     defaults: {
       weights: ['100 900'],
+      subsets: ['latin', 'latin-ext'],
     },
+  },
+
+  image: {
+    quality: 80,
+    format: ['webp'],
   },
 
   icon: {

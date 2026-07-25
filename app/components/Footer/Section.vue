@@ -5,7 +5,9 @@
         <NuxtImg
           src="/images/giarddesign_logo.svg"
           alt="Giard Design Logo"
-          class="h-[19px] brightness-0 invert"
+          :width="115"
+          :height="19"
+          class="h-[19px] w-auto brightness-0 invert"
         />
         <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:gap-6">
           <p class="text-surface text-base tracking-[-0.16px] leading-[1.5]">

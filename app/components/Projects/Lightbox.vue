@@ -86,13 +86,14 @@ onUnmounted(() => {
             leave-from-class="opacity-100"
             leave-to-class="opacity-0"
           >
-            <NuxtImg
+            <img
               :key="currentImage.id"
               :src="currentImage.src"
               :alt="currentImage.alt"
-              format="webp"
+              :width="currentImage.width"
+              :height="currentImage.height"
               class="w-full h-full object-contain rounded-2xl"
-            />
+            >
           </Transition>
 
           <button
@@ -117,12 +118,14 @@ onUnmounted(() => {
             :class="index === activeIndex ? 'ring-2 ring-white opacity-100' : 'ring-1 ring-white/20 opacity-50 hover:opacity-80'"
             @click="activeIndex = index"
           >
-            <NuxtImg
+            <img
               :src="image.src"
               :alt="image.alt"
-              format="webp"
+              :width="image.width"
+              :height="image.height"
+              loading="lazy"
               class="w-full h-full object-cover"
-            />
+            >
           </button>
         </div>
       </div>

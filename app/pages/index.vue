@@ -5,6 +5,5 @@
     <LazyAboutSection />
     <LazyProjectsSection hydrate-on-visible />
     <LazyContactSection />
-    <LazyFooterSection />
   </div>
 </template>

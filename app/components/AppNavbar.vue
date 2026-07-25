@@ -32,6 +32,8 @@ onUnmounted(() => {
         <NuxtImg
           src="/images/giarddesign_logo.svg"
           alt="Giard Design Logo"
+          :width="115"
+          :height="19"
           class="w-28"
         />
       </NuxtLink>

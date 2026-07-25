@@ -22,8 +22,8 @@ const delayStyle = computed(() => ({
   >
     <div class="flex flex-col gap-8">
       <LazyNuxtImg
-        width="44px"
-        height="44px"
+        :width="44"
+        :height="44"
         loading="lazy"
         alt=""
         title=""
