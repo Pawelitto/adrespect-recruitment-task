@@ -1,5 +1,9 @@
 <template>
   <div>
-    <slot />
+    <AppNavbar />
+    <main>
+      <slot />
+    </main>
+    <LazyFooterSection />
   </div>
 </template>
