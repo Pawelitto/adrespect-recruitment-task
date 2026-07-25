@@ -43,8 +43,8 @@ const offerCards: OfferCard[] = [
           <span class="font-heading text-5xl font-medium leading-[1.15] tracking-[-0.03em]">Działamy </span>
           <i class="font-sans text-5xl font-medium leading-[1.15]">kompleksowo</i>
         </p>
-        <p>
-          Oferujemy kompletną obsługę inwestycji terenów zielonych. Projektujemy nowoczesne ogrody przydomowe oraz rezydencjonalne. Stworzymy dla Ciebie projekt, zwizualizujemy go i wcielimy<br> w życie, a na każdym etapie posłużymy radą i wieloletnim doświadczeniem.
+        <p class="font-sans text-base leading-[1.5] tracking-[-0.16px] text-dark">
+          Oferujemy kompletną obsługę inwestycji terenów zielonych. Projektujemy nowoczesne ogrody przydomowe oraz rezydencjonalne. Stworzymy dla Ciebie projekt, zwizualizujemy go i wcielimy w życie, a na każdym etapie posłużymy radą i wieloletnim doświadczeniem.
         </p>
       </div>
     </div>
