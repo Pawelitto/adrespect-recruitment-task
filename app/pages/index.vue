@@ -4,5 +4,6 @@
     <LazyOfferSection />
     <LazyAboutSection />
     <LazyProjectsSection hydrate-on-visible />
+    <LazyContactSection />
   </div>
 </template>
