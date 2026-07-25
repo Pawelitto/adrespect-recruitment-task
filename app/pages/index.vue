@@ -1,6 +1,7 @@
 <template>
   <div>
     <HeroSection />
-    <OfferSection />
+    <LazyOfferSection />
+    <LazyAboutSection />
   </div>
 </template>
