@@ -49,7 +49,7 @@ const { target, isVisible } = useScrollReveal(0.5)
                 class="font-heading text-5xl font-medium leading-[1.15] text-surface"
               >
                 <span class="tracking-[-0.03em]">Tworzymy</span><br>
-                <span class="tracking-[-0.03em]">z </span><i class="tracking-normal">pasją</i>
+                <span class="tracking-[-0.03em]">z </span><i class="font-sans font-medium tracking-normal">pasją</i>
               </p>
             </Transition>
 
@@ -64,9 +64,9 @@ const { target, isVisible } = useScrollReveal(0.5)
             >
               <p
                 v-if="isVisible"
-                class="font-sans text-surface/90 max-w-xl"
+                class="font-sans text-surface text-base leading-[1.5] tracking-[-0.16px] max-w-xl"
               >
-                Każdy projekt to nowe wyzwanie. Dlatego nasz zespół tworzą wykwalifikowani projektanci oraz architekci, których zadaniem jest rozpoznanie i realizacja potrzeb każdego Klienta. Nasza<br> specjalizacja to przestrzenie nowoczesne, które charakteryzuje minimalizm, geometria i elegancka prostota. Tworzymy ogrody małoobsługowe, dostosowane do współczesnego trybu życia.
+                Każdy projekt to nowe wyzwanie. Dlatego nasz zespół tworzą wykwalifikowani projektanci oraz architekci, których zadaniem jest rozpoznanie i realizacja potrzeb każdego Klienta. Nasza specjalizacja to przestrzenie nowoczesne, które charakteryzuje minimalizm, geometria i elegancka prostota. Tworzymy ogrody małoobsługowe, dostosowane do współczesnego trybu życia.
               </p>
             </Transition>
           </div>
@@ -93,7 +93,7 @@ const { target, isVisible } = useScrollReveal(0.5)
           <NuxtLink
             v-if="isVisible"
             to="/"
-            class="flex items-center gap-2.5 px-[22px] pt-3 pb-[14px] ring-1 ring-surface text-surface rounded-[200px] font-sans font-light leading-[150%] hover:bg-surface hover:text-primary transition-colors duration-200"
+            class="flex items-center gap-2.5 px-[22px] pt-3 pb-[14px] ring-1 ring-surface text-surface rounded-[200px] font-sans font-normal leading-[1.5] hover:bg-surface hover:text-primary transition-colors duration-200"
           >
             Poznaj nas bliżej
             <Icon
