@@ -1,3 +1,6 @@
 <template>
-  <HeroSection />
+  <div>
+    <HeroSection />
+    <OfferSection />
+  </div>
 </template>
